@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://https://wmtlabtest-production-01c5.up.railway.app/api"
+  baseURL: "https://wmtlabtest-production-01c5.up.railway.app/api"
 });
 
 export const getItems = () => API.get("/items");
